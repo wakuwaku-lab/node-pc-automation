@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  node-automation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src
+      - ./package.json:/app/package.json
+      - ./package-lock.json:/app/package-lock.json
+    working_dir: /app
+    command: npm install && node src/index.js
+    environment:
+      - NODE_ENV=development

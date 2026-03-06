@@ -1,0 +1,22 @@
+{
+  "name": "node-pc-automation",
+  "version": "1.0.0",
+  "description": "Node.js PC automation example using robotjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "docker:up": "docker-compose up",
+    "docker:build": "docker-compose build"
+  },
+  "keywords": [
+    "nodejs",
+    "automation",
+    "robotjs",
+    "pc-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "robotjs": "^0.6.0"
+  }
+}
